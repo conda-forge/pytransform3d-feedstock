@@ -1,5 +1,5 @@
 {% set name = "pytransform3d" %}
-{% set version = "3.18.0" %}
+{% set version = "4.0.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 3ef0de4fac9a050f59f00e32a4c406d80bba4fc576d2b333b2375b51f53d129a
+  sha256: 859b872221182c239eb1248f5caabf967b6080fc01e3809e212389d6af6a76fd
 
 build:
   noarch: python
